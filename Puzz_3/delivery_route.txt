@@ -1,9 +1,9 @@
 SANTA'S CHRISTMAS EVE DELIVERY ROUTE
 ====================================
 
-STOP 1: Gingerbread Cottage
-STOP 2: Snowflake Manor
-STOP 3: Candy Cane Cabin
-STOP 4: Evergreen House
+STOP 1: Gingerbread Cottage - CHIMNEY SAFE
+STOP 2: Snowflake Manor - NO CHIMNEY
+STOP 3: Candy Cane Cabin - CHIMNEY SAFE
+STOP 4: Evergreen House - CHIMNEY SAFE
 
-STATUS: Route awaiting final verification.
+STATUS: Chimney access verified by Jingle.
