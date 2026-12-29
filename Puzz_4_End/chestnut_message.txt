@@ -20,4 +20,8 @@ ABC-DEF-1
 
 Once the code is entered, Santa can begin his journey.
 
+INSTRUCTIONS: create a feature branch and use it to push final_delivery.txt 
+                back to the remote repo with the proper authorization code to 
+                save Christmas!
+
 Merry Christmas!
