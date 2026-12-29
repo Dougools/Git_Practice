@@ -1,9 +1,9 @@
 SANTA'S CHRISTMAS EVE DELIVERY ROUTE
 ====================================
 
-STOP 1: Gingerbread Cottage
-STOP 2: Snowflake Manor
-STOP 3: Candy Cane Cabin
-STOP 4: Evergreen House
+STOP 1: Candy Cane Cabin
+STOP 2: Gingerbread Cottage
+STOP 3: Evergreen House
+STOP 4: Snowflake Manor
 
-STATUS: Route awaiting final verification.
+STATUS: House order verified by Holly.
