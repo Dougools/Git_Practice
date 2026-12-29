@@ -1,0 +1,23 @@
+NORTH POLE EMERGENCY COMMUNICATION
+==================================
+
+FROM: Chestnut
+TO: Christmas Investigators
+
+The authorization procedure has been confirmed.
+
+The Christmas code is formed using:
+
+- The first three letters of the elf who altered the lists.
+- The first three letters of the missing reindeer's name.
+- The number of the first stop on the corrected route.
+
+Use capital letters and separate each part with a hyphen.
+
+Example:
+
+ABC-DEF-1
+
+Once the code is entered, Santa can begin his journey.
+
+Merry Christmas!
