@@ -1,0 +1,22 @@
+NORTH POLE DELIVERY DEPARTMENT
+==============================
+
+URGENT NOTICE
+
+Santa's delivery route has been compromised.
+
+Holly and Jingle were each assigned to investigate
+the problem independently.
+
+Holly was responsible for determining the correct
+order of the houses.
+
+Jingle was responsible for determining which houses
+have safe chimney access.
+
+Unfortunately, their reports were never combined.
+
+Santa needs one final route containing both sets
+of corrections before Christmas can continue.
+
+The two elves kept their work separate.
